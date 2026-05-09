@@ -1,0 +1,56 @@
+{
+  "overall": {
+    "MCC": 0.2801,
+    "F1": 0.3846,
+    "Precision": 0.8333,
+    "Recall": 0.25
+  },
+  "per_category": {
+    "async wait": {
+      "MCC": null,
+      "F1": 0.8,
+      "Precision": 1.0,
+      "Recall": 0.6667,
+      "count": 6,
+      "note": "only one class present \u2014 MCC undefined"
+    },
+    "concurrency": {
+      "MCC": null,
+      "F1": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "count": 1,
+      "note": "only one class present \u2014 MCC undefined"
+    },
+    "test order dependency": {
+      "MCC": null,
+      "F1": 0.0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "count": 8,
+      "note": "only one class present \u2014 MCC undefined"
+    },
+    "time": {
+      "MCC": null,
+      "F1": 0.0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "count": 2,
+      "note": "only one class present \u2014 MCC undefined"
+    },
+    "unordered collections": {
+      "MCC": null,
+      "F1": 0.0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "count": 3,
+      "note": "only one class present \u2014 MCC undefined"
+    }
+  },
+  "confusion_matrix": {
+    "TP": 5,
+    "TN": 19,
+    "FP": 1,
+    "FN": 15
+  }
+}

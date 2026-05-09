@@ -1,0 +1,41 @@
+id,project,test_name,category,actual_binary,predicted_binary,predicted_label,raw_response,correct
+184,apache_pulsar,testTopicLevelInactivePolicyUpdateAndClean,async wait,1,1,FLAKY,FLAKY,1
+75,apache_hadoop,TestPathData.testUnqualifiedUriContents,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+275,androidx_androidx,testOneTimeRequest_noInitialDelay,time,1,0,NON_FLAKY,NON_FLAKY,0
+78293,apache_beam,SideInputHandlerTest.testNewInputReplacesPreviousInput,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+198,apache_hadoop,TestPathData.testCwdContents,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+290,wildfly_wildfly,b19048b72669fc0e96665b1b125dc1fda21f5993.testListBindingsNameNotFound,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+156144,soot-oss_soot,ClassRenamerTest.getPackageName,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+78294,apache_beam,SideInputHandlerTest.testMultipleWindows,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+94793,ktuukkan_marine-api,AISMessage21ParserTest.getNameExtension,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+188,wildfly_wildfly,b19048b72669fc0e96665b1b125dc1fda21f5993.testLookupBindingUsingNestedContext,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+57228,apache_ozone,TestStatsSchemaDefinition.testIfStatsSchemaCreated,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+199,apache_shardingsphere-elasticjob,b022898ef1b8c984e17efb2a422ee45f6b13e46e.assertGetCurrentShardingTotalCountIfNull,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+274,jReddit_jReddit,KeyValueFormatterTest.testFormatMultipleUTF8,unordered collections,1,0,NON_FLAKY,NON_FLAKY,0
+98278,spotify_docker-client,ImageInfoTest.test1_24,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+148847,microsoft_botbuilder-java,ActivityTest.CreateReplyForConversationUpdateActivity,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+186,apache_struts,13d9053050c9e4fb2ef049db6a37d3f6eebf48fa.testRender_ok,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+111,apache_hadoop,TestPathData.testWithStringAndConfForBuggyPath,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+60892,apache_druid,KafkaEmitterTest.testKafkaEmitter,non-flaky,0,1,FLAKY,FLAKY,0
+37,apache_pulsar,InactiveTopicDeleteTest.testTopicLevelInActiveTopicApi,async wait,1,1,FLAKY,FLAKY,1
+122567,vespa-engine_vespa,ChildProcess2ImplTest.testTimeout,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+12,Ericsson_ecchronos,TestRepairGroup.testGetPartialRepairTasks,unordered collections,1,0,NON_FLAKY,NON_FLAKY,0
+114,camunda-cloud_zeebe,ControlledActorClockEndpointTest.canOffsetMutableClock,time,1,0,NON_FLAKY,NON_FLAKY,0
+139,cdapio_cdap,WorkflowClientTestRun.testWorkflowClient,async wait,1,0,NON_FLAKY,NON_FLAKY,0
+178047,aosp-mirror_platform_frameworks_support,GuidedStepAttributesTest.testActionWithOneSubAction,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+112666,tbsalling_aismessages,NMEAMessageHandlerTest.canHandleUnfragmentedMessageReceived,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+315,square_okhttp,DuplexTest.duplexWithRedirect,async wait,1,0,NON_FLAKY,NON_FLAKY,0
+106629,Alluxio_alluxio,AlluxioJniFuseFileSystemTest.renameOldNotExist,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+86098,graylog2_graylog2-server,EventDefinitionDtoTest.testValidEventDefinitionWithKeySpecInFieldSpec,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+343,OpenAPITools_openapi-generator,AbstractJavaCodegenTest.testAdditionalModelTypeAnnotationsSemiColon,unordered collections,1,0,NON_FLAKY,NON_FLAKY,0
+33874,apache_camel,FhirUpdateIT.testResourceAsStringWithStringId,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+177971,aosp-mirror_platform_frameworks_support,ColorUtilsTest.testColorToXYZ,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+97761,vojtechhabarta_typescript-generator,JaxrsApplicationTest.testWithParsingWithExplicitApplication,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+289,opensearch-project_OpenSearch,testListenerFailures,async wait,1,1,FLAKY,FLAKY,1
+53192,cloudfoundry_uaa,OIDCIdentityProviderDefinitionTests.serialize_prompts,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+156,opensource4you_astraea,MetricsTest.testBytes,concurrency,1,1,FLAKY,FLAKY,1
+53175,cloudfoundry_uaa,ScimGroupTests.test_toString,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+265,apache_hive,testCleanup,async wait,1,1,FLAKY,FLAKY,1
+47,apache_hadoop,TestPeerCache.testEviction,test order dependency,1,0,NON_FLAKY,NON_FLAKY,0
+33845,apache_camel,FhirTransactionIT.testWithStringBundle,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
+78253,apache_beam,StateInternalsTest.testWatermarkEarliestState,non-flaky,0,0,NON_FLAKY,NON_FLAKY,1
